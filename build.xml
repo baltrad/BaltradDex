@@ -201,18 +201,17 @@ along with the BaltradDex software.  If not, see http://www.gnu.org/licenses.
       <!-- Maven-managed runtime dependencies -->
       <fileset dir="lib/maven/libs/runtime">
         <include name="*.jar"/>
-        <!-- spring-jcl provides the commons-logging API; the real jar causes SLF4J routing conflicts -->
-        <exclude name="commons-logging*.jar"/>
       </fileset>
-      
+
       <fileset dir="lib/keyczar">
         <include name="*.jar"/>
       </fileset>
-      
+
       <fileset dir="${beast.path}/libs">
         <include name="*.jar"/>
         <exclude name="slf4j-reload4j*.jar"/>
         <exclude name="reload4j*.jar"/>
+        <!-- exclude beast's copy to avoid shipping two differing versions of the same jar in WEB-INF/lib -->
         <exclude name="commons-logging*.jar"/>
       </fileset>
       <fileset dir="${beast.path}/bin">
