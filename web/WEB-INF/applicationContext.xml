@@ -8,20 +8,20 @@
         http://www.springframework.org/schema/security/spring-security.xsd" 
         xmlns:aop="http://www.springframework.org/schema/aop">  
        
-    <security:http security="none" request-matcher="ant" pattern="/includes/**"/>
-    <security:http security="none" request-matcher="ant" pattern="/help/**"/>
+    <security:http security="none" request-matcher="path" pattern="/includes/**"/>
+    <security:http security="none" request-matcher="path" pattern="/help/**"/>
 
     <!-- Node-to-node API endpoints: use keyczar-based auth, bypass Spring Security -->
-    <security:http security="none" request-matcher="ant" pattern="/post_file.htm"/>
-    <security:http security="none" request-matcher="ant" pattern="/post_message.htm"/>
-    <security:http security="none" request-matcher="ant" pattern="/post_key.htm"/>
-    <security:http security="none" request-matcher="ant" pattern="/datasource_listing.htm"/>
-    <security:http security="none" request-matcher="ant" pattern="/start_subscription.htm"/>
-    <security:http security="none" request-matcher="ant" pattern="/update_subscription.htm"/>
-    <security:http security="none" request-matcher="ant" pattern="/administrator.htm"/>
-    <security:http security="none" request-matcher="ant" pattern="/exchangeManager.htm"/>
+    <security:http security="none" request-matcher="path" pattern="/post_file.htm"/>
+    <security:http security="none" request-matcher="path" pattern="/post_message.htm"/>
+    <security:http security="none" request-matcher="path" pattern="/post_key.htm"/>
+    <security:http security="none" request-matcher="path" pattern="/datasource_listing.htm"/>
+    <security:http security="none" request-matcher="path" pattern="/start_subscription.htm"/>
+    <security:http security="none" request-matcher="path" pattern="/update_subscription.htm"/>
+    <security:http security="none" request-matcher="path" pattern="/administrator.htm"/>
+    <security:http security="none" request-matcher="path" pattern="/exchangeManager.htm"/>
 
-    <security:http auto-config="true" request-matcher="ant">
+    <security:http auto-config="true" request-matcher="path">
         <security:access-denied-handler error-page="/login.htm"/>
         <security:port-mappings>
             <security:port-mapping http="8080" https="8443"/>
