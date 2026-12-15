@@ -135,7 +135,7 @@
         <security:intercept-url pattern="/datasources_remove_selected.htm" access="hasRole('ROLE_ADMIN')" requires-channel="https"/>
         <security:intercept-url pattern="/datasources_remove_status.htm" access="hasRole('ROLE_ADMIN')" requires-channel="https"/>
         
-        <security:intercept-url pattern="subscription_remove_downloads_peers.htm" access="hasRole('ROLE_ADMIN')" requires-channel="https"/>
+        <security:intercept-url pattern="/subscription_remove_downloads_peers.htm" access="hasRole('ROLE_ADMIN')" requires-channel="https"/>
         <security:intercept-url pattern="/subscription_remove_downloads.htm" access="hasRole('ROLE_ADMIN')" requires-channel="https"/>
         <security:intercept-url pattern="/subscription_remove_uploads.htm" access="hasRole('ROLE_ADMIN')" requires-channel="https"/>
         <security:intercept-url pattern="/subscription_remove_selected_downloads.htm" access="hasRole('ROLE_ADMIN')" requires-channel="https"/>
